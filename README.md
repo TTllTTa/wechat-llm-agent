@@ -1,4 +1,4 @@
-# wechat-llm-agent
+﻿# wechat-llm-agent
 
 **English** | [简体中文](README.zh-CN.md)
 
@@ -6,8 +6,8 @@ Connect a **spare WeChat account** to an LLM (DeepSeek by default) on Windows an
 on its own, within a persona and a contact allow-list. Built for single-account, low-frequency
 personal use — no bulk sending, no marketing, no scraping.
 
-**中文**：把微信小号接入大模型（DeepSeek）的 Windows 实现——按人设和联系人白名单自动回复，
-发送不抢前台、不动鼠标，全屏游戏和双屏混合缩放下也能用。
+**中文**：把微信小号接入大模型（DeepSeek）的 Windows 实现——微信 AI 自动回复 / 微信机器人，
+按人设和联系人白名单聊天，发送不抢前台、不动鼠标，全屏游戏和双屏混合缩放下也能用。
 
 > ⚠️ **Read this first**
 >
