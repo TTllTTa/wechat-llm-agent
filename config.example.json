@@ -1,0 +1,86 @@
+{
+  "wechat": {
+    "data_dir": "C:\\Users\\<your-name>\\Documents\\xwechat_files",
+    "account": "wxid_your_bot"
+  },
+  "deepseek": {
+    "api_key_env": "DEEPSEEK_API_KEY",
+    "base_url": "https://api.deepseek.com/v1",
+    "model": "deepseek-chat",
+    "temperature": 0.9,
+    "timeout_seconds": 60
+  },
+  "safety": {
+    "dry_run": true,
+    "allowed_contacts": [],
+    "master_contacts": [
+      "你的管理员备注"
+    ],
+    "priority_contacts": [],
+    "master_reply_names": [
+      "小助手"
+    ],
+    "ignored_contacts": [
+      "filehelper",
+      "weixin"
+    ],
+    "allow_groups": false,
+    "group_trigger_names": [
+      "小助手"
+    ],
+    "normal_group_consider_without_trigger": false,
+    "max_message_age_seconds": 180,
+    "startup_unread_catchup_minutes": 0,
+    "quiet_hours": [
+      "00:00",
+      "07:30"
+    ]
+  },
+  "reply": {
+    "trigger_prefix": "",
+    "history_limit": 12,
+    "reply_delay_seconds": [
+      3,
+      8
+    ],
+    "segment_delay_seconds": [
+      1,
+      2
+    ],
+    "max_segments": 2,
+    "max_chars_per_segment": 240,
+    "min_seconds_between_replies": 20,
+    "max_replies_per_hour": 12,
+    "defer_while_fullscreen": true,
+    "defer_max_seconds": 300
+  },
+  "long_term_memory": {
+    "enabled": true,
+    "relevant_history_limit": 8,
+    "max_relevant_chars": 1800
+  },
+  "expression": {
+    "enabled": true,
+    "emoji_probability": 0.2,
+    "max_emojis_per_reply": 1,
+    "stickers_enabled": false
+  },
+  "growth": {
+    "enabled": true,
+    "update_every_sent": 8,
+    "history_limit": 30,
+    "max_journal_chars": 3000,
+    "max_contact_memory_chars": 1200
+  },
+  "group_profiles": [],
+  "paths": {
+    "persona": "persona.example.md",
+    "style_examples": "style_examples.example.md",
+    "growth": "growth.md",
+    "stickers": "assets/stickers/library.json",
+    "incoming_images": "data/incoming_images",
+    "database": "data/bridge.sqlite3",
+    "listener_watermark": "data/listener_watermark.json",
+    "log": "data/bridge.log"
+  }
+}

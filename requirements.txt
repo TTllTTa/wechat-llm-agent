@@ -1,0 +1,5 @@
+wechatauto-replica==1.2.7.0
+openai==3.37.0
+winsdk==1.0.0b10
+pypinyin==0.55.0
+

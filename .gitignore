@@ -1,0 +1,40 @@
+# 运行时与隐私文件，一律不进仓库
+
+## 凭据
+.env
+*.env
+!*.env.example
+
+## 虚拟环境与缓存
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+## 本地配置与人格（因人而异，不作为示例）
+config.json
+persona.md
+style_examples.md
+growth.md
+profiles/*.md
+!profiles/example-*.md
+USER_PREFERENCES.md
+
+## 运行时数据（聊天记忆、水位、日志、截图）
+data/*
+!data/.gitkeep
+wechatauto_logs/
+@AutomationLog.txt
+*.log
+
+## 聊天数据库与媒体
+*.sqlite3
+*.sqlite3-*
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.wxgf
+
+## 微信表情库（版权不属于本项目）
+assets/
