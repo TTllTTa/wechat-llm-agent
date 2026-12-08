@@ -36,7 +36,7 @@ wechatauto_logs/
 *.gif
 *.wxgf
 
-## 微信表情库（版权不属于本项目）
-assets/
+## 微信表情库（版权不属于本项目，只忽略根目录）
+/assets/
 ## 文档配图（要进仓库，不受上面的 *.png 规则影响）
 !docs/assets/*.png
