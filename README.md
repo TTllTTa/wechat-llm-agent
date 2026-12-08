@@ -35,6 +35,11 @@ WeChat local DB (read-only) → new message → filters (allow-list / group rule
 - Built-in single-instance lock, per-contact cooldown, hourly cap, quiet hours, and dropping of
   stale messages.
 
+![Three send channels](docs/assets/send-channels.png)
+
+*Channel ① writes and sends without taking focus or moving the cursor; ② queues replies while a
+fullscreen app owns the desktop; ③ is the GUI fallback.*
+
 ## Three send channels (the interesting part)
 
 The hard part of automating WeChat is not calling the model — it is **getting the message out**.
